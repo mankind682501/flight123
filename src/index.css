@@ -1,0 +1,13 @@
+/* td img {
+  width: 40px;
+  height: auto;
+  object-fit: contain;
+  vertical-align: middle;
+} */
+
+body {
+  background: url("https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1600&q=80")
+    no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+}
